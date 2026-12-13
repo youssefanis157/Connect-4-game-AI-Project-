@@ -1,0 +1,2 @@
+# Phase 1 uses Python's standard library only.
+# pygame-ce will be added when we build the graphical interface.
